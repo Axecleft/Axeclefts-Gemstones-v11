@@ -1,7 +1,17 @@
 # Axecleft's Gemstones
+
+> **Maintenance only:** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features. New development happens in the Foundry v14 / D35E 3.2 version.
+
 3.5 SRD gemstones for the D35E system, plus a Treasure Generator for gems, art objects and jewelry.
 
 Changelog:
+
+v1.11.6.29:
+
+- **Money changers** (Merchant Generator 7.99, shop sheet 1.44; suggested by Seph): a merchant can change coins for the players: any currency it takes, at its own rate, less a fee, set in its sheet's GM settings. The new **Money changer** shop type has no stock and only changes money (5% fee; it never runs out of coins).
+- **Shop name** (Merchant Generator 7.99; suggested by Seph): the Merchant tab has a Shop name field beside Name. Leave it blank for a random name that fits the shop; the dice button rolls both.
+- Shop sheet 1.43: the Pick a pocket and haggling buttons show the Trading as character's skill bonus (Sleight of Hand, Diplomacy, Intimidate, Bluff).
+- **Maintenance only.** This is the Foundry v11 / D35E 2.4.3 version. It gets bug fixes but no new features; new development happens in the Foundry v14 / D35E 3.2 version.
 
 v1.14.6.27:
 
